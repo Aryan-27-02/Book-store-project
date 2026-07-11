@@ -1,0 +1,19 @@
+# Environment variables
+server/.env
+
+# Node modules
+client/frontend-bookstore/node_modules/
+server/node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Build folder
+client/frontend-bookstore/dist/
