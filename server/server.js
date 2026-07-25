@@ -20,7 +20,13 @@ const transport = nodemailer.createTransport({
     pass: process.env.EMAIL_PASS, // MUST be a Google App Password
   },
 });
-
+transport.verify((error, success) => {
+  if (error) {
+    console.error("SMTP Error:", error);
+  } else {
+    console.log("SMTP Server is ready");
+  }
+});
 app.post("/orders", async (req, res) => {
   try {
     const order = new Ord(req.body);
