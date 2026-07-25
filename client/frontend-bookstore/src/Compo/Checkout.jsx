@@ -25,7 +25,7 @@ function Checkout({cart, setCart}){
             totalamount
         };
         
-        const response = await fetch("https://book-store-backend-sdg5.onrender.com/orders", {
+        const response = await fetch(`${import.meta.env.VITE_API_URL}/orders`, {
             method: "POST",
             headers: {
                 "Content-type": "application/json"
