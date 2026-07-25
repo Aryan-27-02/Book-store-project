@@ -25,7 +25,7 @@ function Checkout({cart, setCart}){
             totalamount
         };
         
-        const response = await fetch("http://localhost:5000/orders", {
+        const response = await fetch("https://book-store-backend-sdg5.onrender.com/orders", {
             method: "POST",
             headers: {
                 "Content-type": "application/json"

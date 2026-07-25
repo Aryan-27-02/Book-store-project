@@ -24,7 +24,7 @@ function Home({cart, setCart}) {
     }
     useEffect(() => {
         async function fetchBooks() {
-            const response = await fetch("http://localhost:5000/books");
+            const response = await fetch("https://book-store-backend-sdg5.onrender.com/books");
             const data = await response.json();
             setBooks(data);
             
