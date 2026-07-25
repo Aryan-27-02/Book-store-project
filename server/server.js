@@ -12,14 +12,21 @@ app.get("/", (req, res) => {
   res.send("backend is running");
 });
 const transport = nodemailer.createTransport({
-  host: "smtp.gmail.com",
-  port: 465,
-  secure: true, // use SSL
+  service: "gmail",
   auth: {
     user: process.env.EMAIL,
-    pass: process.env.EMAIL_PASS, // MUST be a Google App Password
+    pass: process.env.EMAIL_PASS,
   },
 });
+// const transport = nodemailer.createTransport({
+//   host: "smtp.gmail.com",
+//   port: 465,
+//   secure: true, // use SSL
+//   auth: {
+//     user: process.env.EMAIL,
+//     pass: process.env.EMAIL_PASS, // MUST be a Google App Password
+//   },
+// });
 transport.verify((error, success) => {
   if (error) {
     console.error("SMTP Error:", error);
